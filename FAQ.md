@@ -21,8 +21,5 @@ Every route is prerendered and then hydrated, so the first render must match in 
 **Does `npm test` pass?**
 The only test, `src/App.test.js`, is the Create React App default that looks for the text "learn react", which the site does not render. Expect it to fail until it is replaced.
 
-**The README lists Axios and React PDF. Where are they?**
-They are not in `package.json`. The resume page uses an iframe of cv.dawidolko.pl, not a PDF renderer.
-
 **Why are project detail pages not in the sitemap?**
 They are `noindex, follow` with no canonical, because the same projects are indexed on dawidolko.pl.
