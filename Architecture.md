@@ -44,3 +44,5 @@ flowchart LR
   E -->|GitHub Actions| F[GitHub Pages: olkodawid.dawidolko.pl]
   G[cv.dawidolko.pl] -->|iframe + cv:height message| F
 ```
+
+![Resume page showing the live CV from cv.dawidolko.pl with a download button](https://raw.githubusercontent.com/dawidolko/portfolio/main/docs/screenshots/resume.webp)

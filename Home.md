@@ -1,5 +1,7 @@
 # portfolio
 
+![portfolio: a picture of the project above a band with its logo, its name and olkodawid.dawidolko.pl](https://raw.githubusercontent.com/wiki/dawidolko/portfolio/images/banner.jpg)
+
 The personal portfolio site of Dawid Olko (2025-2026 version), a React single-page app with a dark theme. It has a home page with an animated intro, an about page with skills, tools and a GitHub activity calendar, a project grid with a detail page per project, a photo blog and a resume page.
 
 The project text is not kept here: it is copied from `data/projects.json` in the [dawidolko.pl](https://github.com/dawidolko/dawidolko.pl) repository. The resume page shows the live CV from [cv.dawidolko.pl](https://cv.dawidolko.pl/) in an iframe. After the build, every route is prerendered to its own HTML file, which React then hydrates.
@@ -16,6 +18,10 @@ Live site: [olkodawid.dawidolko.pl](https://olkodawid.dawidolko.pl/)
 - Particle background (`react-tsparticles`), tilt cards, typewriter intro
 - Prerendered HTML per route with its own title, description and canonical; project pages are `noindex, follow` because they are indexed on dawidolko.pl
 - Installable as a PWA, an accessibility panel, self-hosted fonts
+
+![Portfolio home page with typewriter intro and particle background](https://raw.githubusercontent.com/dawidolko/portfolio/main/docs/screenshots/home.webp)
+
+![About page showing skillset badges, toolstack and GitHub contribution calendar](https://raw.githubusercontent.com/dawidolko/portfolio/main/docs/screenshots/about.webp)
 
 ## Tech stack
 

@@ -28,6 +28,8 @@ npm test                # react-scripts test
 
 `npm run projects:sync` reads `../dawidolko.pl/data/projects.json` when that repository is cloned next to this one, and otherwise downloads `https://dawidolko.pl/data/projects.json`. It writes `src/data/projects.json` and a lighter `src/data/project-cards.json`. Commit both; the CI build uses the committed files and needs no network.
 
+![Projects page with card grid and hover overlays linking to GitHub and live demos](https://raw.githubusercontent.com/dawidolko/portfolio/main/docs/screenshots/projects.webp)
+
 ## Before you commit
 
 The checklist in [AGENTS.md](https://github.com/dawidolko/portfolio/blob/main/AGENTS.md) asks that `npm run build` succeeds, keyboard focus stays visible and there is one `<h1>` per route.
